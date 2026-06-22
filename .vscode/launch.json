@@ -20,6 +20,17 @@
       "runtimeExecutable": "nodemon",
       "runtimeArgs": ["--inspect=9229"],
       "outputCapture": "std"
+    },
+    {
+      "name": "Listen for Xdebug (Attach)",
+      "type": "php",
+      "request": "launch",
+      "port": 9003,
+      "preLaunchTask": "Start PHP Built-in Server",
+      "stopOnEntry": false,
+      "pathMappings": {
+        "/": "${workspaceFolder}"
+      }
     }
   ]
 }
